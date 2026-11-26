@@ -892,3 +892,57 @@ I/239/hip_main. Galaxy geometry: OpenNGC (Mattia Verga, CC BY-SA 4.0).
 Colour reference card only: Hubble Heritage opo0328a (2003), NASA/ESA and The Hubble Heritage Team (STScI/AURA), public
 domain (https://hubblesite.org/copyright), via Wikimedia Commons. Adapted by catalogue-star registration, rotation to
 north-up/east-left, resampling and plain margins. No photo pixels enter the physical simulation.
+
+1.4 additions to these notices (2026-11-10; entries that were missing, no data or code changed)
+------------------------------------------------------------------------------------------------
+MUSE Orion Nebula mosaic: Weilbacher P. M. et al. (2015), "A MUSE map of the central Orion Nebula (M 42)",
+A&A 582, A114, DOI 10.1051/0004-6361/201526529. ESO VLT/MUSE observations; emission-line maps from the AIP MUSE
+science data page, https://data.aip.de/projects/musescience.html , DOI 10.17876/data/2023_3 (DATA_SOURCES.md M01/M02).
+Used for the Huygens core level of M42 (data/scenes/atlas2/m42*, reused by the later M42 entries): line maps at
+1.6 arcsec per pixel, scaled to NSNS DR0.2 H-alpha (median NSNS/MUSE ratio, as recorded in the atlas metadata).
+Only these numerical derivatives are packaged; the original FITS files are not distributed. Licence: not verified yet. docs/DATA_LICENSES.md records the source as "ESO data, published via CDS" with
+the licence review pending; no licence terms are asserted here. The combined M42 data keep the NSNS DR0.2
+attribution and CC BY-NC-SA 4.0 conditions stated above.
+
+JavaScript libraries bundled in the app (vendor chunk)
+React 19.3.0 and React DOM 19.3.0, with their dependency scheduler 0.28.0:
+Copyright (c) Meta Platforms, Inc. and affiliates. MIT License.
+Zustand 5.0.15: Copyright (c) 2019 Paul Henschel. MIT License.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+Meteor and aurora model tables (data/transients/)
+
+Numerical values and formulae taken from the published literature listed in
+docs/research/2026-11-meteors.md and docs/research/2026-11-aurora.md (among them
+Borovicka et al. 1999 and 2014; Koschack & Rendtel 1990; Sarma & Jones 1985;
+Jacchia, Verniani & Briggs 1967; Vallance Jones 1974 as reproduced in the AFGL
+Handbook of Geophysics and the Space Environment, 1985; Mangina et al. 2011,
+ApJS 196, 13; Shemansky & Vallance Jones 1968). Atomic line data: NIST Atomic
+Spectra Database (public domain). The aurora's N2 band intensities below 800 nm
+are scaled to the shape of the TREx spectrograph data of Gillies et al. 2019
+(Zenodo 10.5281/zenodo.3552801, CC BY 4.0; Geophys. Res. Lett. 46, 7207,
+doi:10.1029/2019GL083272): four window factors derived from it are included.
+Meteor Na/Mg ratios by speed derived from the meteor table of Vojacek V.,
+Borovicka J., Koten P., Spurny P., Stork R. 2015, A&A 580, A67, retrieved from
+VizieR (CDS, Strasbourg; catalogue J/A+A/580/A67). This research has made use
+of the VizieR catalogue access tool, CDS, Strasbourg, France.
+Persistent-train statistics from Cordonnier L. E. et al. 2024,
+arXiv:2407.18344.

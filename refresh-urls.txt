@@ -4,4 +4,6 @@ https://phosphorsky.com/sw.js
 https://phosphorsky.com/app.webmanifest
 https://phosphorsky.com/about.html
 https://phosphorsky.com/about-en.html
+https://phosphorsky.com/selftest.html
+https://phosphorsky.com/devicetest.html
 https://phosphorsky.com/hosting.json

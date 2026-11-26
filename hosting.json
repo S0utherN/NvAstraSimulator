@@ -3,8 +3,8 @@
   "packages": {
     "app": {
       "baseUrl": "./",
-      "manifest": "package-manifest.548c2fecb41847c7.json",
-      "sha256": "548c2fecb41847c7ad3110e1979c0d4451a60d682ff9b4aa4162cea7c5df18e0"
+      "manifest": "package-manifest.ab9d3f7805a5b32c.json",
+      "sha256": "ab9d3f7805a5b32ce2d5a156ca0aaaec7cce522358cdfff43cc644680fa5e520"
     }
   },
   "routes": [

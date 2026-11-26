@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
   "definition": "unique response body bytes, no Content-Encoding; headers/TLS excluded",
-  "totalBytes": 15501810,
+  "totalBytes": 16033758,
   "files": [
     {
       "bundle": "app",
       "path": "about-en.html",
       "url": "https://phosphorsky.com/about-en.html",
-      "bytes": 19802
+      "bytes": 20390
     },
     {
       "bundle": "app",
       "path": "about.html",
       "url": "https://phosphorsky.com/about.html",
-      "bytes": 18525
+      "bytes": 19083
     },
     {
       "bundle": "app",
       "path": "app.html",
       "url": "https://phosphorsky.com/app.html",
-      "bytes": 8187
+      "bytes": 9020
     },
     {
       "bundle": "app",
@@ -29,21 +29,99 @@
     },
     {
       "bundle": "app",
-      "path": "assets/FilterBench-BiIxstZi.js",
-      "url": "https://phosphorsky.com/assets/FilterBench-BiIxstZi.js",
-      "bytes": 18789
+      "path": "assets/FilterBench-DMNGztna.js",
+      "url": "https://phosphorsky.com/assets/FilterBench-DMNGztna.js",
+      "bytes": 18821
     },
     {
       "bundle": "app",
-      "path": "assets/VerifyPanel-D5UGUQq5.js",
-      "url": "https://phosphorsky.com/assets/VerifyPanel-D5UGUQq5.js",
-      "bytes": 24953
+      "path": "assets/GearAdvice-W0kTJes4.js",
+      "url": "https://phosphorsky.com/assets/GearAdvice-W0kTJes4.js",
+      "bytes": 14504
     },
     {
       "bundle": "app",
-      "path": "assets/app-CTKnY57J.js",
-      "url": "https://phosphorsky.com/assets/app-CTKnY57J.js",
-      "bytes": 5488
+      "path": "assets/GlobalSettings-u1V5PYoq.js",
+      "url": "https://phosphorsky.com/assets/GlobalSettings-u1V5PYoq.js",
+      "bytes": 17624
+    },
+    {
+      "bundle": "app",
+      "path": "assets/HelpDrawer-CQahS4oS.js",
+      "url": "https://phosphorsky.com/assets/HelpDrawer-CQahS4oS.js",
+      "bytes": 1698
+    },
+    {
+      "bundle": "app",
+      "path": "assets/HelpDrawer-DgEe-A68.css",
+      "url": "https://phosphorsky.com/assets/HelpDrawer-DgEe-A68.css",
+      "bytes": 340
+    },
+    {
+      "bundle": "app",
+      "path": "assets/Onboarding-BQnIMvxp.js",
+      "url": "https://phosphorsky.com/assets/Onboarding-BQnIMvxp.js",
+      "bytes": 15250
+    },
+    {
+      "bundle": "app",
+      "path": "assets/SkyAssistSettings-vZqHxP8H.js",
+      "url": "https://phosphorsky.com/assets/SkyAssistSettings-vZqHxP8H.js",
+      "bytes": 6146
+    },
+    {
+      "bundle": "app",
+      "path": "assets/SkyAtlasDrawer-DPCnaBxd.js",
+      "url": "https://phosphorsky.com/assets/SkyAtlasDrawer-DPCnaBxd.js",
+      "bytes": 104336
+    },
+    {
+      "bundle": "app",
+      "path": "assets/TransientControls-DWwA6Cgm.js",
+      "url": "https://phosphorsky.com/assets/TransientControls-DWwA6Cgm.js",
+      "bytes": 9799
+    },
+    {
+      "bundle": "app",
+      "path": "assets/VerifyPanel-DbtWX1Uz.js",
+      "url": "https://phosphorsky.com/assets/VerifyPanel-DbtWX1Uz.js",
+      "bytes": 26409
+    },
+    {
+      "bundle": "app",
+      "path": "assets/app-DotYwTYa.js",
+      "url": "https://phosphorsky.com/assets/app-DotYwTYa.js",
+      "bytes": 11688
+    },
+    {
+      "bundle": "app",
+      "path": "assets/arch-ha-thumb-Cfhq3SrV.webp",
+      "url": "https://phosphorsky.com/assets/arch-ha-thumb-Cfhq3SrV.webp",
+      "bytes": 2714
+    },
+    {
+      "bundle": "app",
+      "path": "assets/arch-thumb-DhAtp_h3.webp",
+      "url": "https://phosphorsky.com/assets/arch-thumb-DhAtp_h3.webp",
+      "bytes": 2580
+    },
+    {
+      "bundle": "app",
+      "path": "assets/aurora-probe.worker-BRJQipcx.js",
+      "url": "https://phosphorsky.com/assets/aurora-probe.worker-BRJQipcx.js",
+      "bytes": 245181
+    },
+    {
+      "bundle": "app",
+      "path": "assets/aurora-thumb-BlYuAPGa.webp",
+      "url": "https://phosphorsky.com/assets/aurora-thumb-BlYuAPGa.webp",
+      "bytes": 1362
+    },
+    {
+      "bundle": "app",
+      "path": "assets/axis-response-SY73b1ze.js",
+      "url": "https://phosphorsky.com/assets/axis-response-SY73b1ze.js",
+      "bytes": 352
     },
     {
       "bundle": "app",
@@ -59,15 +137,21 @@
     },
     {
       "bundle": "app",
-      "path": "assets/boot-B_QbFPMZ.js",
-      "url": "https://phosphorsky.com/assets/boot-B_QbFPMZ.js",
-      "bytes": 1412754
+      "path": "assets/boot-CjmHkb5v.css",
+      "url": "https://phosphorsky.com/assets/boot-CjmHkb5v.css",
+      "bytes": 166112
     },
     {
       "bundle": "app",
-      "path": "assets/boot-C4JdKalC.css",
-      "url": "https://phosphorsky.com/assets/boot-C4JdKalC.css",
-      "bytes": 203166
+      "path": "assets/boot-VYRPt16q.js",
+      "url": "https://phosphorsky.com/assets/boot-VYRPt16q.js",
+      "bytes": 1423494
+    },
+    {
+      "bundle": "app",
+      "path": "assets/changelog-BYBnM4h9.js",
+      "url": "https://phosphorsky.com/assets/changelog-BYBnM4h9.js",
+      "bytes": 22225
     },
     {
       "bundle": "app",
@@ -77,21 +161,45 @@
     },
     {
       "bundle": "app",
-      "path": "assets/hosting-CESaPPfJ.js",
-      "url": "https://phosphorsky.com/assets/hosting-CESaPPfJ.js",
-      "bytes": 7666
+      "path": "assets/error-log-Bi1npiyC.js",
+      "url": "https://phosphorsky.com/assets/error-log-Bi1npiyC.js",
+      "bytes": 1851
     },
     {
       "bundle": "app",
-      "path": "assets/i18n-data-en-C2oW5vhk.js",
-      "url": "https://phosphorsky.com/assets/i18n-data-en-C2oW5vhk.js",
-      "bytes": 42872
+      "path": "assets/fader-CZbC3Y76.webp",
+      "url": "https://phosphorsky.com/assets/fader-CZbC3Y76.webp",
+      "bytes": 2530
     },
     {
       "bundle": "app",
-      "path": "assets/i18n-en-DozqAyOH.js",
-      "url": "https://phosphorsky.com/assets/i18n-en-DozqAyOH.js",
-      "bytes": 372393
+      "path": "assets/gear-advice-AE1-sIMu.css",
+      "url": "https://phosphorsky.com/assets/gear-advice-AE1-sIMu.css",
+      "bytes": 2521
+    },
+    {
+      "bundle": "app",
+      "path": "assets/gland-IWQR3wOx.webp",
+      "url": "https://phosphorsky.com/assets/gland-IWQR3wOx.webp",
+      "bytes": 3230
+    },
+    {
+      "bundle": "app",
+      "path": "assets/hosting-Cx_gIgKJ.js",
+      "url": "https://phosphorsky.com/assets/hosting-Cx_gIgKJ.js",
+      "bytes": 11265
+    },
+    {
+      "bundle": "app",
+      "path": "assets/i18n-data-en-B_sKNCI4.js",
+      "url": "https://phosphorsky.com/assets/i18n-data-en-B_sKNCI4.js",
+      "bytes": 42828
+    },
+    {
+      "bundle": "app",
+      "path": "assets/i18n-en-Bz_4_XzV.js",
+      "url": "https://phosphorsky.com/assets/i18n-en-Bz_4_XzV.js",
+      "bytes": 312392
     },
     {
       "bundle": "app",
@@ -125,15 +233,63 @@
     },
     {
       "bundle": "app",
-      "path": "assets/iit-engrave-G-QbqIZD.woff2",
-      "url": "https://phosphorsky.com/assets/iit-engrave-G-QbqIZD.woff2",
-      "bytes": 65424
+      "path": "assets/iit-engrave-CA31ce5t.woff2",
+      "url": "https://phosphorsky.com/assets/iit-engrave-CA31ce5t.woff2",
+      "bytes": 67832
+    },
+    {
+      "bundle": "app",
+      "path": "assets/label-DiQDKvzv.webp",
+      "url": "https://phosphorsky.com/assets/label-DiQDKvzv.webp",
+      "bytes": 3066
+    },
+    {
+      "bundle": "app",
+      "path": "assets/lamp-C1KD2jiw.webp",
+      "url": "https://phosphorsky.com/assets/lamp-C1KD2jiw.webp",
+      "bytes": 2894
+    },
+    {
+      "bundle": "app",
+      "path": "assets/lcd-D-W-Wo05.webp",
+      "url": "https://phosphorsky.com/assets/lcd-D-W-Wo05.webp",
+      "bytes": 2156
+    },
+    {
+      "bundle": "app",
+      "path": "assets/lessons-Cp5HGsRR.js",
+      "url": "https://phosphorsky.com/assets/lessons-Cp5HGsRR.js",
+      "bytes": 16480
+    },
+    {
+      "bundle": "app",
+      "path": "assets/m81-m82-CSM-GRY3.webp",
+      "url": "https://phosphorsky.com/assets/m81-m82-CSM-GRY3.webp",
+      "bytes": 3316
     },
     {
       "bundle": "app",
       "path": "assets/messier-DUURdV6a.js",
       "url": "https://phosphorsky.com/assets/messier-DUURdV6a.js",
       "bytes": 24379
+    },
+    {
+      "bundle": "app",
+      "path": "assets/meteors-thumb-BQhDiTT9.webp",
+      "url": "https://phosphorsky.com/assets/meteors-thumb-BQhDiTT9.webp",
+      "bytes": 1604
+    },
+    {
+      "bundle": "app",
+      "path": "assets/mount-BWy9U7O7.webp",
+      "url": "https://phosphorsky.com/assets/mount-BWy9U7O7.webp",
+      "bytes": 3768
+    },
+    {
+      "bundle": "app",
+      "path": "assets/nebula-thumb-DVH1VP0p.webp",
+      "url": "https://phosphorsky.com/assets/nebula-thumb-DVH1VP0p.webp",
+      "bytes": 1756
     },
     {
       "bundle": "app",
@@ -149,27 +305,45 @@
     },
     {
       "bundle": "app",
-      "path": "assets/sky-worker-DaPn8AOO.js",
-      "url": "https://phosphorsky.com/assets/sky-worker-DaPn8AOO.js",
-      "bytes": 21512
+      "path": "assets/sky-worker-BAvNgbvE.js",
+      "url": "https://phosphorsky.com/assets/sky-worker-BAvNgbvE.js",
+      "bytes": 21243
     },
     {
       "bundle": "app",
-      "path": "assets/snapshot-sheet-DxzXwpEa.js",
-      "url": "https://phosphorsky.com/assets/snapshot-sheet-DxzXwpEa.js",
-      "bytes": 61445
+      "path": "assets/slot-BRST8k6c.webp",
+      "url": "https://phosphorsky.com/assets/slot-BRST8k6c.webp",
+      "bytes": 1440
     },
     {
       "bundle": "app",
-      "path": "assets/snapshot-station-CMB0fCz3.js",
-      "url": "https://phosphorsky.com/assets/snapshot-station-CMB0fCz3.js",
-      "bytes": 21380
+      "path": "assets/snapshot-card-B7hfcmZ7.js",
+      "url": "https://phosphorsky.com/assets/snapshot-card-B7hfcmZ7.js",
+      "bytes": 6272
     },
     {
       "bundle": "app",
-      "path": "assets/spectral-worker-BUznlQnq.js",
-      "url": "https://phosphorsky.com/assets/spectral-worker-BUznlQnq.js",
-      "bytes": 67127
+      "path": "assets/snapshot-sheet-Bnv9QPX_.js",
+      "url": "https://phosphorsky.com/assets/snapshot-sheet-Bnv9QPX_.js",
+      "bytes": 61623
+    },
+    {
+      "bundle": "app",
+      "path": "assets/snapshot-station-26_qh0kC.js",
+      "url": "https://phosphorsky.com/assets/snapshot-station-26_qh0kC.js",
+      "bytes": 21409
+    },
+    {
+      "bundle": "app",
+      "path": "assets/spectral-worker-1BruCxjC.js",
+      "url": "https://phosphorsky.com/assets/spectral-worker-1BruCxjC.js",
+      "bytes": 88260
+    },
+    {
+      "bundle": "app",
+      "path": "assets/sprites-thumb-C47Qs3J6.webp",
+      "url": "https://phosphorsky.com/assets/sprites-thumb-C47Qs3J6.webp",
+      "bytes": 1202
     },
     {
       "bundle": "app",
@@ -179,15 +353,33 @@
     },
     {
       "bundle": "app",
+      "path": "assets/starfield-thumb-C9BFHG_8.webp",
+      "url": "https://phosphorsky.com/assets/starfield-thumb-C9BFHG_8.webp",
+      "bytes": 1298
+    },
+    {
+      "bundle": "app",
       "path": "assets/stars-CfSBWhW6.js",
       "url": "https://phosphorsky.com/assets/stars-CfSBWhW6.js",
       "bytes": 47115
     },
     {
       "bundle": "app",
-      "path": "assets/vendor--Do4GtAm.js",
-      "url": "https://phosphorsky.com/assets/vendor--Do4GtAm.js",
-      "bytes": 223060
+      "path": "assets/station-all-DkXVqird.css",
+      "url": "https://phosphorsky.com/assets/station-all-DkXVqird.css",
+      "bytes": 48158
+    },
+    {
+      "bundle": "app",
+      "path": "assets/transient-probe-DWhIO3Hz.js",
+      "url": "https://phosphorsky.com/assets/transient-probe-DWhIO3Hz.js",
+      "bytes": 20988
+    },
+    {
+      "bundle": "app",
+      "path": "assets/vendor-DHsdD_W9.js",
+      "url": "https://phosphorsky.com/assets/vendor-DHsdD_W9.js",
+      "bytes": 221959
     },
     {
       "bundle": "app",
@@ -251,9 +443,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/continuum-gaia-v1/o10/manifest.d118b54923f31c48.json.gz",
-      "url": "https://phosphorsky.com/data/sky/continuum-gaia-v1/o10/manifest.d118b54923f31c48.json.gz",
-      "bytes": 13128
+      "path": "data/sky/continuum-gaia-v1/o10/manifest.dfe8f47822cdbf0c.json.gz",
+      "url": "https://phosphorsky.com/data/sky/continuum-gaia-v1/o10/manifest.dfe8f47822cdbf0c.json.gz",
+      "bytes": 13126
     },
     {
       "bundle": "app",
@@ -509,20 +701,20 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/continuum-gaia-v1/o11/manifest.9f4c4dd0c495fd96.json.gz",
-      "url": "https://phosphorsky.com/data/sky/continuum-gaia-v1/o11/manifest.9f4c4dd0c495fd96.json.gz",
-      "bytes": 46224
+      "path": "data/sky/continuum-gaia-v1/o11/manifest.b7be503c8012b771.json.gz",
+      "url": "https://phosphorsky.com/data/sky/continuum-gaia-v1/o11/manifest.b7be503c8012b771.json.gz",
+      "bytes": 46222
     },
     {
       "bundle": "app",
-      "path": "data/sky/continuum-gaia-v1/o12/manifest.291646874cd68b80.json.gz",
-      "url": "https://phosphorsky.com/data/sky/continuum-gaia-v1/o12/manifest.291646874cd68b80.json.gz",
-      "bytes": 69347
+      "path": "data/sky/continuum-gaia-v1/o12/manifest.ac09c9994d1608c9.json.gz",
+      "url": "https://phosphorsky.com/data/sky/continuum-gaia-v1/o12/manifest.ac09c9994d1608c9.json.gz",
+      "bytes": 69346
     },
     {
       "bundle": "app",
-      "path": "data/sky/galaxies-v1/manifest.0ed9fcb3d1259fa4.json.gz",
-      "url": "https://phosphorsky.com/data/sky/galaxies-v1/manifest.0ed9fcb3d1259fa4.json.gz",
+      "path": "data/sky/galaxies-v1/manifest.f4e804889722f63e.json.gz",
+      "url": "https://phosphorsky.com/data/sky/galaxies-v1/manifest.f4e804889722f63e.json.gz",
       "bytes": 4790
     },
     {
@@ -797,15 +989,15 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/manifest.2ef7f48c9e0af372.json.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/manifest.2ef7f48c9e0af372.json.gz",
-      "bytes": 39919
+      "path": "data/sky/stars-v1/manifest.970c1cd6819c6e56.json.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/manifest.970c1cd6819c6e56.json.gz",
+      "bytes": 41581
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0132.ec87f26341c9a6f1.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0132.ec87f26341c9a6f1.bin.gz",
-      "bytes": 5119
+      "path": "data/sky/stars-v1/tile-0132.70f8708a40e14866.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0132.70f8708a40e14866.bin.gz",
+      "bytes": 5105
     },
     {
       "bundle": "app",
@@ -857,9 +1049,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0456.3bff42ba8bada18d.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0456.3bff42ba8bada18d.bin.gz",
-      "bytes": 9991
+      "path": "data/sky/stars-v1/tile-0456.a6320798764a1f94.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0456.a6320798764a1f94.bin.gz",
+      "bytes": 9965
     },
     {
       "bundle": "app",
@@ -911,9 +1103,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0465.d7c4e4aec4b663a6.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0465.d7c4e4aec4b663a6.bin.gz",
-      "bytes": 10356
+      "path": "data/sky/stars-v1/tile-0465.a7ab5c353127c4d9.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0465.a7ab5c353127c4d9.bin.gz",
+      "bytes": 10352
     },
     {
       "bundle": "app",
@@ -959,9 +1151,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0474.405a190fc3508dcd.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0474.405a190fc3508dcd.bin.gz",
-      "bytes": 7396
+      "path": "data/sky/stars-v1/tile-0474.749bf99302143a38.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0474.749bf99302143a38.bin.gz",
+      "bytes": 7391
     },
     {
       "bundle": "app",
@@ -977,9 +1169,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0477.95bed56cad992ea3.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0477.95bed56cad992ea3.bin.gz",
-      "bytes": 17372
+      "path": "data/sky/stars-v1/tile-0477.352bd482e8042198.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0477.352bd482e8042198.bin.gz",
+      "bytes": 17370
     },
     {
       "bundle": "app",
@@ -989,9 +1181,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0479.269005b072898a86.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0479.269005b072898a86.bin.gz",
-      "bytes": 15685
+      "path": "data/sky/stars-v1/tile-0479.c75ba00a83ac8092.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0479.c75ba00a83ac8092.bin.gz",
+      "bytes": 15682
     },
     {
       "bundle": "app",
@@ -1007,15 +1199,15 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0482.04403f6ac92d696a.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0482.04403f6ac92d696a.bin.gz",
-      "bytes": 6220
+      "path": "data/sky/stars-v1/tile-0482.6169dd9fd6c2f121.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0482.6169dd9fd6c2f121.bin.gz",
+      "bytes": 6219
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0483.9b133ceff5da21a3.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0483.9b133ceff5da21a3.bin.gz",
-      "bytes": 5628
+      "path": "data/sky/stars-v1/tile-0483.b6910b65edbf31d6.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0483.b6910b65edbf31d6.bin.gz",
+      "bytes": 5619
     },
     {
       "bundle": "app",
@@ -1031,9 +1223,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0486.47a75ef0bbbbca25.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0486.47a75ef0bbbbca25.bin.gz",
-      "bytes": 6543
+      "path": "data/sky/stars-v1/tile-0486.a8c0a84fb08fec65.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0486.a8c0a84fb08fec65.bin.gz",
+      "bytes": 6527
     },
     {
       "bundle": "app",
@@ -1055,9 +1247,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0490.aca7db1768758b9a.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0490.aca7db1768758b9a.bin.gz",
-      "bytes": 4720
+      "path": "data/sky/stars-v1/tile-0490.5da8fa3c507cb65d.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0490.5da8fa3c507cb65d.bin.gz",
+      "bytes": 4700
     },
     {
       "bundle": "app",
@@ -1067,9 +1259,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0492.9049be7efb31faa9.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0492.9049be7efb31faa9.bin.gz",
-      "bytes": 6790
+      "path": "data/sky/stars-v1/tile-0492.9e0e52fb12013d14.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0492.9e0e52fb12013d14.bin.gz",
+      "bytes": 6794
     },
     {
       "bundle": "app",
@@ -1079,21 +1271,21 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0494.78587d078e78f554.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0494.78587d078e78f554.bin.gz",
-      "bytes": 5966
+      "path": "data/sky/stars-v1/tile-0494.2558e601824df4ec.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0494.2558e601824df4ec.bin.gz",
+      "bytes": 5965
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0495.1d91380ef6ef064c.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0495.1d91380ef6ef064c.bin.gz",
-      "bytes": 5998
+      "path": "data/sky/stars-v1/tile-0495.5b10fccab530bd27.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0495.5b10fccab530bd27.bin.gz",
+      "bytes": 5975
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0496.87169c95d0030c96.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0496.87169c95d0030c96.bin.gz",
-      "bytes": 12891
+      "path": "data/sky/stars-v1/tile-0496.302cfe52493c925b.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0496.302cfe52493c925b.bin.gz",
+      "bytes": 12889
     },
     {
       "bundle": "app",
@@ -1139,9 +1331,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0646.826ffa0ccb4856f7.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0646.826ffa0ccb4856f7.bin.gz",
-      "bytes": 21635
+      "path": "data/sky/stars-v1/tile-0646.c9227e004ce005c2.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0646.c9227e004ce005c2.bin.gz",
+      "bytes": 21628
     },
     {
       "bundle": "app",
@@ -1151,9 +1343,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0651.b0e04f31b91ceaee.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0651.b0e04f31b91ceaee.bin.gz",
-      "bytes": 26791
+      "path": "data/sky/stars-v1/tile-0651.c68aded134e03c7f.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0651.c68aded134e03c7f.bin.gz",
+      "bytes": 26779
     },
     {
       "bundle": "app",
@@ -1175,15 +1367,15 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0655.1b95dbb127ebad22.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0655.1b95dbb127ebad22.bin.gz",
-      "bytes": 16858
+      "path": "data/sky/stars-v1/tile-0655.576c7d39fcd1b0a7.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0655.576c7d39fcd1b0a7.bin.gz",
+      "bytes": 16844
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0656.125a5c9e9c7b4365.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0656.125a5c9e9c7b4365.bin.gz",
-      "bytes": 17255
+      "path": "data/sky/stars-v1/tile-0656.039241b697760a47.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0656.039241b697760a47.bin.gz",
+      "bytes": 17250
     },
     {
       "bundle": "app",
@@ -1199,15 +1391,15 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0659.3c2fb14aa6a46892.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0659.3c2fb14aa6a46892.bin.gz",
-      "bytes": 20718
+      "path": "data/sky/stars-v1/tile-0659.7dccc3f7a4966cdf.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0659.7dccc3f7a4966cdf.bin.gz",
+      "bytes": 20716
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0660.dcdc39b5c04e2fbd.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0660.dcdc39b5c04e2fbd.bin.gz",
-      "bytes": 20900
+      "path": "data/sky/stars-v1/tile-0660.fb1c18e567844da0.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0660.fb1c18e567844da0.bin.gz",
+      "bytes": 20906
     },
     {
       "bundle": "app",
@@ -1223,9 +1415,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0663.23df8de3a2b7e9cf.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0663.23df8de3a2b7e9cf.bin.gz",
-      "bytes": 17106
+      "path": "data/sky/stars-v1/tile-0663.dcdb955482a0d4bb.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0663.dcdb955482a0d4bb.bin.gz",
+      "bytes": 17096
     },
     {
       "bundle": "app",
@@ -1247,9 +1439,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0667.9f78234aa952904b.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0667.9f78234aa952904b.bin.gz",
-      "bytes": 10044
+      "path": "data/sky/stars-v1/tile-0667.9a2a9a867096d6cd.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0667.9a2a9a867096d6cd.bin.gz",
+      "bytes": 10040
     },
     {
       "bundle": "app",
@@ -1259,8 +1451,8 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0669.ca758851e9058fe7.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0669.ca758851e9058fe7.bin.gz",
+      "path": "data/sky/stars-v1/tile-0669.4719cb0774c62ebc.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0669.4719cb0774c62ebc.bin.gz",
       "bytes": 15075
     },
     {
@@ -1319,15 +1511,15 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0690.e71b16ac829f121a.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0690.e71b16ac829f121a.bin.gz",
-      "bytes": 7810
+      "path": "data/sky/stars-v1/tile-0690.6528ce0b568d1204.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0690.6528ce0b568d1204.bin.gz",
+      "bytes": 7811
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0691.b75ebdec92326780.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0691.b75ebdec92326780.bin.gz",
-      "bytes": 6948
+      "path": "data/sky/stars-v1/tile-0691.8a9b1a02c9c0032a.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0691.8a9b1a02c9c0032a.bin.gz",
+      "bytes": 6942
     },
     {
       "bundle": "app",
@@ -1337,9 +1529,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0693.69f953ebcbfd2872.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0693.69f953ebcbfd2872.bin.gz",
-      "bytes": 6857
+      "path": "data/sky/stars-v1/tile-0693.53421c0064105913.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0693.53421c0064105913.bin.gz",
+      "bytes": 6853
     },
     {
       "bundle": "app",
@@ -1367,15 +1559,15 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0701.d1d4fa5fa009d828.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0701.d1d4fa5fa009d828.bin.gz",
-      "bytes": 5508
+      "path": "data/sky/stars-v1/tile-0701.088bc0fae73e226f.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0701.088bc0fae73e226f.bin.gz",
+      "bytes": 5492
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0703.0826e54388c5c693.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0703.0826e54388c5c693.bin.gz",
-      "bytes": 4586
+      "path": "data/sky/stars-v1/tile-0703.689f81b7b5a73d1b.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0703.689f81b7b5a73d1b.bin.gz",
+      "bytes": 4578
     },
     {
       "bundle": "app",
@@ -1385,9 +1577,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0713.052e83dea1e64c1b.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0713.052e83dea1e64c1b.bin.gz",
-      "bytes": 8083
+      "path": "data/sky/stars-v1/tile-0713.1b3f5944026be8b7.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0713.1b3f5944026be8b7.bin.gz",
+      "bytes": 8071
     },
     {
       "bundle": "app",
@@ -1403,9 +1595,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0716.7fb13ee21e86fccb.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0716.7fb13ee21e86fccb.bin.gz",
-      "bytes": 6644
+      "path": "data/sky/stars-v1/tile-0716.2d7353cd0bff9072.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0716.2d7353cd0bff9072.bin.gz",
+      "bytes": 6633
     },
     {
       "bundle": "app",
@@ -1421,21 +1613,21 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0719.1b9bc360603f79d4.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0719.1b9bc360603f79d4.bin.gz",
-      "bytes": 6571
+      "path": "data/sky/stars-v1/tile-0719.8a106c020ba732f1.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0719.8a106c020ba732f1.bin.gz",
+      "bytes": 6566
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0728.587f5a9b7f565764.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0728.587f5a9b7f565764.bin.gz",
-      "bytes": 5716
+      "path": "data/sky/stars-v1/tile-0728.061b8a77ba9db272.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0728.061b8a77ba9db272.bin.gz",
+      "bytes": 5713
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0730.448c3b8e5e8ff10d.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0730.448c3b8e5e8ff10d.bin.gz",
-      "bytes": 5681
+      "path": "data/sky/stars-v1/tile-0730.b5048cb1d2d81a90.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0730.b5048cb1d2d81a90.bin.gz",
+      "bytes": 5682
     },
     {
       "bundle": "app",
@@ -1463,9 +1655,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0740.01bc960112c384f4.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0740.01bc960112c384f4.bin.gz",
-      "bytes": 8816
+      "path": "data/sky/stars-v1/tile-0740.699ac8d1e928d383.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0740.699ac8d1e928d383.bin.gz",
+      "bytes": 8815
     },
     {
       "bundle": "app",
@@ -1481,9 +1673,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0743.4c97fa6b29598949.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0743.4c97fa6b29598949.bin.gz",
-      "bytes": 8077
+      "path": "data/sky/stars-v1/tile-0743.3807b9c1e6dd8ffd.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0743.3807b9c1e6dd8ffd.bin.gz",
+      "bytes": 8073
     },
     {
       "bundle": "app",
@@ -1493,9 +1685,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0745.ebacd3fa69946964.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0745.ebacd3fa69946964.bin.gz",
-      "bytes": 12203
+      "path": "data/sky/stars-v1/tile-0745.676e4acef613a7e2.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0745.676e4acef613a7e2.bin.gz",
+      "bytes": 12193
     },
     {
       "bundle": "app",
@@ -1541,9 +1733,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0754.dd27446139358980.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0754.dd27446139358980.bin.gz",
-      "bytes": 7188
+      "path": "data/sky/stars-v1/tile-0754.e0213ef5820e124d.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0754.e0213ef5820e124d.bin.gz",
+      "bytes": 7185
     },
     {
       "bundle": "app",
@@ -1553,21 +1745,21 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0760.f5d14e152d4c4edf.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0760.f5d14e152d4c4edf.bin.gz",
-      "bytes": 7818
+      "path": "data/sky/stars-v1/tile-0760.25b82401c26fad08.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0760.25b82401c26fad08.bin.gz",
+      "bytes": 7813
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0761.b1d8708f49aebeca.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0761.b1d8708f49aebeca.bin.gz",
-      "bytes": 8320
+      "path": "data/sky/stars-v1/tile-0761.be96ee462594b810.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0761.be96ee462594b810.bin.gz",
+      "bytes": 8316
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0762.7034752cc8110116.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0762.7034752cc8110116.bin.gz",
-      "bytes": 9142
+      "path": "data/sky/stars-v1/tile-0762.83dce0d5d7954d15.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0762.83dce0d5d7954d15.bin.gz",
+      "bytes": 9138
     },
     {
       "bundle": "app",
@@ -1577,9 +1769,9 @@
     },
     {
       "bundle": "app",
-      "path": "data/sky/stars-v1/tile-0766.82ae48a5db5dbf99.bin.gz",
-      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0766.82ae48a5db5dbf99.bin.gz",
-      "bytes": 8650
+      "path": "data/sky/stars-v1/tile-0766.7016552682e3603c.bin.gz",
+      "url": "https://phosphorsky.com/data/sky/stars-v1/tile-0766.7016552682e3603c.bin.gz",
+      "bytes": 8649
     },
     {
       "bundle": "app",
@@ -1621,19 +1813,19 @@
       "bundle": "app",
       "path": "index.html",
       "url": "https://phosphorsky.com/index.html",
-      "bytes": 8187
+      "bytes": 9020
     },
     {
       "bundle": "app",
-      "path": "package-manifest.548c2fecb41847c7.json",
-      "url": "https://phosphorsky.com/package-manifest.548c2fecb41847c7.json",
+      "path": "package-manifest.ab9d3f7805a5b32c.json",
+      "url": "https://phosphorsky.com/package-manifest.ab9d3f7805a5b32c.json",
       "bytes": 2468337
     },
     {
       "bundle": "app",
       "path": "product.json",
       "url": "https://phosphorsky.com/product.json",
-      "bytes": 186
+      "bytes": 187
     },
     {
       "bundle": "app",
@@ -1651,7 +1843,7 @@
       "bundle": "app",
       "path": "sw.js",
       "url": "https://phosphorsky.com/sw.js",
-      "bytes": 11032
+      "bytes": 22828
     }
   ]
 }

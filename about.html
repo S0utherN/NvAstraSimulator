@@ -2,6 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8" />
+  <meta name="phosphor-build" content="1bc09a534128a426">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#04070a" />
@@ -97,6 +98,7 @@
           <tr><td>SDSS-V LVM</td><td>上帝之眼谱线亮度</td><td>SDSS 公开数据（Sánchez et al. 2026），按 SDSS 要求致谢；<span class="nc">商业用途须 ARC 批准</span></td></tr>
           <tr><td>Carina Treasury / HST ACS</td><td>船底星云锁孔核心的真实 F658N 形态</td><td>NASA/ESA、Nathan Smith 团队、STScI/MAST，提案 10241/10475；<a href="https://archive.stsci.edu/prepds/carina/">Carina Treasury 科学拼图</a>。重采样、恒星与缺口掩码，按 VPHAS+/SHASSA 匹配；含 [N II] 和连续谱，仅有覆盖处采用。</td></tr>
           <tr><td>Orion Treasury / ESO WFI</td><td>M42 核心周围的 Hα 波段形态；两晚短曝光，按 NSNS 定标，MUSE 核心保留</td><td>Da Rio et al. 2009, ApJS 183, 261；ESO/MPIA 2.2 m WFI；<a href="https://archive.stsci.edu/prepds/orion/">MAST/STScI Orion Treasury 公共科学数据</a>。进行了面积平均、去星掩码和 NSNS 低频匹配；含 [N II] 和连续谱，不是独立纯 Hα 测光。</td></tr>
+          <tr><td>MUSE 猎户座拼图（Weilbacher et al. 2015）</td><td>M42 Huygens 核心的谱线图（1.6″／像素），按 NSNS Hα 定标</td><td>Weilbacher et al. 2015, A&amp;A 582, A114；ESO VLT/MUSE 观测，谱线图取自 <a href="https://data.aip.de/projects/musescience.html">AIP 的 MUSE 科学数据页</a>（DOI 10.17876/data/2023_3）。只包含重采样并重新定标后的数值衍生图，不含原始 FITS；再分发许可尚待核对。</td></tr>
           <tr><td>IPHAS DR2 / CDS</td><td>眉月／新月 NGC 6888 的局部 Hα 波段细节；低信噪和伪影处回退 NSNS</td><td>IPHAS 团队；INT/Isaac Newton Group（La Palma，IAC）；Cambridge Astronomical Survey Unit；University of Hertfordshire，STFC ST/J001333/1；Barentsen et al. 2014。<a href="https://alasky.cds.unistra.fr/MocServer/query?ID=CDS/P/IPHAS/DR2/halpha&amp;fmt=html&amp;get=record">CDS HiPS</a>：CNRS/Unistra，Buga M.，ODbL-1.0。仅形态近似，非独立纯 Hα 定标；组合数据保留 NSNS 非商业与相同方式共享要求。</td></tr>
           <tr><td>Pan-STARRS1 DR1（g 波段）</td><td>上帝之眼及历史 atlas11 形态；M51、M101、狮子座三重奏仅采用受置信度与幅度限制的加法细节，亮度仍由 NSNS 决定</td><td>图像 © PS1 Science Consortium，经 CDS HiPS 获取，ODbL-1.0（Chambers et al. 2016；Flewelling et al. 2020）。致谢：The Pan-STARRS1 Surveys (PS1) and the PS1 public science archive have been made possible through contributions by the Institute for Astronomy, the University of Hawaii, the Pan-STARRS Project Office, the Max-Planck Society and its participating institutes, the Max Planck Institute for Astronomy, Heidelberg and the Max Planck Institute for Extraterrestrial Physics, Garching, The Johns Hopkins University, Durham University, the University of Edinburgh, the Queen's University Belfast, the Harvard-Smithsonian Center for Astrophysics, the Las Cumbres Observatory Global Telescope Network Incorporated, the National Central University of Taiwan, the Space Telescope Science Institute, the National Aeronautics and Space Administration under Grant No. NNX08AR22G issued through the Planetary Science Division of the NASA Science Mission Directorate, the National Science Foundation Grant No. AST-1238877, the University of Maryland, Eotvos Lorand University (ELTE), the Los Alamos National Laboratory, and the Gordon and Betty Moore Foundation.</td></tr>
           <tr><td>Finkbeiner (2003) Hα 全天图</td><td>广域背景</td><td>NASA LAMBDA 发布（含 WHAM、VTSS、SHASSA），署名</td></tr>
@@ -127,7 +129,7 @@
 <script>
   // Version line from the build's product.json; the page works without it.
   fetch('./product.json').then(r => r.ok ? r.json() : null).then(p => {
-    if (p) document.getElementById('version').textContent = '版本 ' + p.version + ' · 物理模型 ' + p.modelVersion + ' · 数据 ' + p.dataFamily;
+    if (p) document.getElementById('version').textContent = '版本 ' + (p.displayVersion || p.version) + ' · 物理模型 ' + p.modelVersion + ' · 数据 ' + p.dataFamily;
   }).catch(() => {});
 </script>
 </body>
