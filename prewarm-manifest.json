@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "definition": "unique response body bytes, no Content-Encoding; headers/TLS excluded",
-  "totalBytes": 16033758,
+  "totalBytes": 16036274,
   "files": [
     {
       "bundle": "app",
@@ -29,27 +29,21 @@
     },
     {
       "bundle": "app",
-      "path": "assets/FilterBench-DMNGztna.js",
-      "url": "https://phosphorsky.com/assets/FilterBench-DMNGztna.js",
+      "path": "assets/FilterBench-Ca2LRDGn.js",
+      "url": "https://phosphorsky.com/assets/FilterBench-Ca2LRDGn.js",
       "bytes": 18821
     },
     {
       "bundle": "app",
-      "path": "assets/GearAdvice-W0kTJes4.js",
-      "url": "https://phosphorsky.com/assets/GearAdvice-W0kTJes4.js",
+      "path": "assets/GearAdvice-C9_ZIlT5.js",
+      "url": "https://phosphorsky.com/assets/GearAdvice-C9_ZIlT5.js",
       "bytes": 14504
     },
     {
       "bundle": "app",
-      "path": "assets/GlobalSettings-u1V5PYoq.js",
-      "url": "https://phosphorsky.com/assets/GlobalSettings-u1V5PYoq.js",
+      "path": "assets/GlobalSettings-0A0fg7AZ.js",
+      "url": "https://phosphorsky.com/assets/GlobalSettings-0A0fg7AZ.js",
       "bytes": 17624
-    },
-    {
-      "bundle": "app",
-      "path": "assets/HelpDrawer-CQahS4oS.js",
-      "url": "https://phosphorsky.com/assets/HelpDrawer-CQahS4oS.js",
-      "bytes": 1698
     },
     {
       "bundle": "app",
@@ -59,38 +53,44 @@
     },
     {
       "bundle": "app",
-      "path": "assets/Onboarding-BQnIMvxp.js",
-      "url": "https://phosphorsky.com/assets/Onboarding-BQnIMvxp.js",
+      "path": "assets/HelpDrawer-wIg934fk.js",
+      "url": "https://phosphorsky.com/assets/HelpDrawer-wIg934fk.js",
+      "bytes": 1698
+    },
+    {
+      "bundle": "app",
+      "path": "assets/Onboarding-DBmXNQp_.js",
+      "url": "https://phosphorsky.com/assets/Onboarding-DBmXNQp_.js",
       "bytes": 15250
     },
     {
       "bundle": "app",
-      "path": "assets/SkyAssistSettings-vZqHxP8H.js",
-      "url": "https://phosphorsky.com/assets/SkyAssistSettings-vZqHxP8H.js",
+      "path": "assets/SkyAssistSettings-C1ezs_a6.js",
+      "url": "https://phosphorsky.com/assets/SkyAssistSettings-C1ezs_a6.js",
       "bytes": 6146
     },
     {
       "bundle": "app",
-      "path": "assets/SkyAtlasDrawer-DPCnaBxd.js",
-      "url": "https://phosphorsky.com/assets/SkyAtlasDrawer-DPCnaBxd.js",
+      "path": "assets/SkyAtlasDrawer-DOf3xKx6.js",
+      "url": "https://phosphorsky.com/assets/SkyAtlasDrawer-DOf3xKx6.js",
       "bytes": 104336
     },
     {
       "bundle": "app",
-      "path": "assets/TransientControls-DWwA6Cgm.js",
-      "url": "https://phosphorsky.com/assets/TransientControls-DWwA6Cgm.js",
+      "path": "assets/TransientControls-VAhlE45t.js",
+      "url": "https://phosphorsky.com/assets/TransientControls-VAhlE45t.js",
       "bytes": 9799
     },
     {
       "bundle": "app",
-      "path": "assets/VerifyPanel-DbtWX1Uz.js",
-      "url": "https://phosphorsky.com/assets/VerifyPanel-DbtWX1Uz.js",
+      "path": "assets/VerifyPanel-DIQcHiJX.js",
+      "url": "https://phosphorsky.com/assets/VerifyPanel-DIQcHiJX.js",
       "bytes": 26409
     },
     {
       "bundle": "app",
-      "path": "assets/app-DotYwTYa.js",
-      "url": "https://phosphorsky.com/assets/app-DotYwTYa.js",
+      "path": "assets/app-Cw1Tyh4d.js",
+      "url": "https://phosphorsky.com/assets/app-Cw1Tyh4d.js",
       "bytes": 11688
     },
     {
@@ -107,9 +107,9 @@
     },
     {
       "bundle": "app",
-      "path": "assets/aurora-probe.worker-BRJQipcx.js",
-      "url": "https://phosphorsky.com/assets/aurora-probe.worker-BRJQipcx.js",
-      "bytes": 245181
+      "path": "assets/aurora-probe.worker-BlzjAL4a.js",
+      "url": "https://phosphorsky.com/assets/aurora-probe.worker-BlzjAL4a.js",
+      "bytes": 245426
     },
     {
       "bundle": "app",
@@ -119,8 +119,8 @@
     },
     {
       "bundle": "app",
-      "path": "assets/axis-response-SY73b1ze.js",
-      "url": "https://phosphorsky.com/assets/axis-response-SY73b1ze.js",
+      "path": "assets/axis-response-D99GVlYI.js",
+      "url": "https://phosphorsky.com/assets/axis-response-D99GVlYI.js",
       "bytes": 352
     },
     {
@@ -137,21 +137,21 @@
     },
     {
       "bundle": "app",
+      "path": "assets/boot-CEyxcDaP.js",
+      "url": "https://phosphorsky.com/assets/boot-CEyxcDaP.js",
+      "bytes": 1425261
+    },
+    {
+      "bundle": "app",
       "path": "assets/boot-CjmHkb5v.css",
       "url": "https://phosphorsky.com/assets/boot-CjmHkb5v.css",
       "bytes": 166112
     },
     {
       "bundle": "app",
-      "path": "assets/boot-VYRPt16q.js",
-      "url": "https://phosphorsky.com/assets/boot-VYRPt16q.js",
-      "bytes": 1423494
-    },
-    {
-      "bundle": "app",
-      "path": "assets/changelog-BYBnM4h9.js",
-      "url": "https://phosphorsky.com/assets/changelog-BYBnM4h9.js",
-      "bytes": 22225
+      "path": "assets/changelog-B-qEyPjy.js",
+      "url": "https://phosphorsky.com/assets/changelog-B-qEyPjy.js",
+      "bytes": 22389
     },
     {
       "bundle": "app",
@@ -161,8 +161,8 @@
     },
     {
       "bundle": "app",
-      "path": "assets/error-log-Bi1npiyC.js",
-      "url": "https://phosphorsky.com/assets/error-log-Bi1npiyC.js",
+      "path": "assets/error-log-DLHn4IGS.js",
+      "url": "https://phosphorsky.com/assets/error-log-DLHn4IGS.js",
       "bytes": 1851
     },
     {
@@ -185,8 +185,8 @@
     },
     {
       "bundle": "app",
-      "path": "assets/hosting-Cx_gIgKJ.js",
-      "url": "https://phosphorsky.com/assets/hosting-Cx_gIgKJ.js",
+      "path": "assets/hosting-DIJRVsft.js",
+      "url": "https://phosphorsky.com/assets/hosting-DIJRVsft.js",
       "bytes": 11265
     },
     {
@@ -197,9 +197,9 @@
     },
     {
       "bundle": "app",
-      "path": "assets/i18n-en-Bz_4_XzV.js",
-      "url": "https://phosphorsky.com/assets/i18n-en-Bz_4_XzV.js",
-      "bytes": 312392
+      "path": "assets/i18n-en-DGyv2ICR.js",
+      "url": "https://phosphorsky.com/assets/i18n-en-DGyv2ICR.js",
+      "bytes": 312671
     },
     {
       "bundle": "app",
@@ -257,8 +257,8 @@
     },
     {
       "bundle": "app",
-      "path": "assets/lessons-Cp5HGsRR.js",
-      "url": "https://phosphorsky.com/assets/lessons-Cp5HGsRR.js",
+      "path": "assets/lessons-B_tdPjce.js",
+      "url": "https://phosphorsky.com/assets/lessons-B_tdPjce.js",
       "bytes": 16480
     },
     {
@@ -317,20 +317,20 @@
     },
     {
       "bundle": "app",
-      "path": "assets/snapshot-card-B7hfcmZ7.js",
-      "url": "https://phosphorsky.com/assets/snapshot-card-B7hfcmZ7.js",
+      "path": "assets/snapshot-card-BhQRoAno.js",
+      "url": "https://phosphorsky.com/assets/snapshot-card-BhQRoAno.js",
       "bytes": 6272
     },
     {
       "bundle": "app",
-      "path": "assets/snapshot-sheet-Bnv9QPX_.js",
-      "url": "https://phosphorsky.com/assets/snapshot-sheet-Bnv9QPX_.js",
+      "path": "assets/snapshot-sheet-DD7J0K2F.js",
+      "url": "https://phosphorsky.com/assets/snapshot-sheet-DD7J0K2F.js",
       "bytes": 61623
     },
     {
       "bundle": "app",
-      "path": "assets/snapshot-station-26_qh0kC.js",
-      "url": "https://phosphorsky.com/assets/snapshot-station-26_qh0kC.js",
+      "path": "assets/snapshot-station-CJYZy6FN.js",
+      "url": "https://phosphorsky.com/assets/snapshot-station-CJYZy6FN.js",
       "bytes": 21409
     },
     {
@@ -371,9 +371,9 @@
     },
     {
       "bundle": "app",
-      "path": "assets/transient-probe-DWhIO3Hz.js",
-      "url": "https://phosphorsky.com/assets/transient-probe-DWhIO3Hz.js",
-      "bytes": 20988
+      "path": "assets/transient-probe-CeM8l-Og.js",
+      "url": "https://phosphorsky.com/assets/transient-probe-CeM8l-Og.js",
+      "bytes": 21050
     },
     {
       "bundle": "app",
@@ -1825,7 +1825,7 @@
       "bundle": "app",
       "path": "product.json",
       "url": "https://phosphorsky.com/product.json",
-      "bytes": 187
+      "bytes": 186
     },
     {
       "bundle": "app",

@@ -1,9 +1,9 @@
 {
   "name": "NvAstraSimulator",
-  "version": "1.4.0",
-  "preview": 16,
+  "version": "1.4.1",
+  "preview": 1,
   "modelVersion": "eyepiece-d183",
   "dataFamily": "atlas17-v1",
   "linkVersion": 16,
-  "displayVersion": "1.4.0"
+  "displayVersion": "1.4.1"
 }
