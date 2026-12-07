@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#04070a" />
+  <title>暗场读数换算 EBI · 光子雨</title>
+  <meta name="description" content="用 SQM-L 读增像管的暗场，结合管温、参数纸增益和荧光屏颜色，估算等效背景照度 EBI，并给出误差范围。" />
+  <link rel="canonical" href="https://phosphorsky.com/ebi.html" />
+  <link rel="icon" href="./icons/icon-192.png" type="image/png" />
+  <style>
+    :root { --bg: #04070a; --panel: rgba(12, 19, 24, 0.78); --line: rgba(150, 220, 210, 0.12); --line2: rgba(150, 220, 210, 0.26); --text: #d6e3e1; --muted: #8fa5a2; --faint: #5b6f6d; --accent: #6fe3d1; --warn: #e8b877; --field: rgba(3, 8, 11, 0.72); }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; background: radial-gradient(120% 60% at 50% 0%, #0b1a1d 0%, var(--bg) 55%) fixed, var(--bg); color: var(--text);
+      font: 15px/1.75 'PingFang SC', 'HarmonyOS Sans SC', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; -webkit-text-size-adjust: 100%; }
+    main { max-width: 760px; margin: 0 auto; padding: 28px 16px 56px; }
+    header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+    header img { width: 48px; height: 48px; border-radius: 12px; }
+    h1 { margin: 0; font-size: 22px; font-weight: 600; }
+    header p { margin: 0; color: var(--muted); font-size: 13px; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 8px; }
+    nav a, .back { color: var(--accent); text-decoration: none; font-size: 14px; padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; }
+    section { margin-top: 18px; padding: 18px 18px 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); }
+    h2 { margin: 0 0 10px; font-size: 17px; font-weight: 600; color: var(--accent); }
+    p, li { color: var(--muted); }
+    p { margin: 0 0 10px; }
+    ul, ol { margin: 0 0 10px; padding-left: 1.3em; }
+    strong { color: var(--text); font-weight: 600; }
+    a { color: var(--accent); }
+    .lead { color: var(--text); margin-top: 14px; }
+
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .field { display: block; margin: 0 0 12px; min-width: 0; }
+    .lab, legend { display: block; padding: 0; margin-bottom: 4px; font-size: 13.5px; color: var(--text); }
+    .lab small { margin-left: 6px; font-size: 12px; color: var(--faint); }
+    .hint { margin: -6px 0 12px; font-size: 12.5px; line-height: 1.6; color: var(--faint); }
+    input[type=number], select { width: 100%; height: 46px; padding: 0 12px; font: inherit; font-size: 17px; color: var(--text); background: var(--field);
+      border: 1px solid var(--line2); border-radius: 10px; outline: none; font-variant-numeric: tabular-nums; }
+    input[type=number] { -moz-appearance: textfield; appearance: textfield; }
+    input[type=number]::-webkit-outer-spin-button, input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+    input::placeholder { color: var(--faint); }
+    input[type=number]:focus, select:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(111, 227, 209, 0.14); }
+    select { font-size: 15px; padding: 0 8px; }
+    .pair { display: grid; grid-template-columns: 1fr 128px; gap: 8px; }
+    fieldset { min-width: 0; margin: 0 0 12px; padding: 0; border: 0; }
+    .seg { display: flex; flex-wrap: wrap; gap: 8px; }
+    .seg label { position: relative; flex: 1 1 0; min-width: 92px; }
+    .seg input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+    .seg span { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 6px 4px; text-align: center; font-size: 14px; line-height: 1.3;
+      color: var(--muted); background: var(--field); border: 1px solid var(--line2); border-radius: 10px; }
+    .seg input:checked + span { color: #04110f; background: var(--accent); border-color: var(--accent); font-weight: 600; }
+    .seg input:focus-visible + span { box-shadow: 0 0 0 3px rgba(111, 227, 209, 0.3); }
+    details.adv { margin: 4px 0 10px; border-top: 1px solid var(--line); }
+    details.adv summary { padding: 10px 0 6px; font-size: 14px; color: var(--accent); cursor: pointer; }
+    .check { display: flex; align-items: flex-start; gap: 10px; margin: 0 0 12px; font-size: 13.5px; line-height: 1.6; color: var(--muted); }
+    .check input { flex: none; width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--accent); }
+    .btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 6px; }
+    .btn { height: 42px; padding: 0 18px; font: inherit; font-size: 14.5px; color: var(--accent); background: transparent; border: 1px solid var(--line2); border-radius: 999px; cursor: pointer; }
+    .btn.primary { color: #04110f; background: var(--accent); border-color: var(--accent); font-weight: 600; }
+
+    #result { border-color: rgba(111, 227, 209, 0.32); }
+    .empty { margin: 0 0 6px; color: var(--muted); }
+    .cap { margin: 0; font-size: 13.5px; color: var(--muted); }
+    .big { margin: 2px 0 0; font-size: 46px; line-height: 1.15; font-weight: 600; color: var(--text); font-variant-numeric: tabular-nums; }
+    .big small { font-size: 18px; font-weight: 400; color: var(--muted); }
+    .rng { margin: 4px 0 14px; font-size: 14.5px; font-variant-numeric: tabular-nums; }
+    .bar { margin: 0 0 14px; }
+    .track { position: relative; height: 12px; border-radius: 6px; background: rgba(150, 220, 210, 0.08); }
+    .track i { position: absolute; top: 0; bottom: 0; display: block; }
+    .track .g { width: 1px; background: var(--line2); }
+    #b2 { border-radius: 6px; background: rgba(111, 227, 209, 0.24); }
+    #b1 { border-radius: 6px; background: rgba(111, 227, 209, 0.62); }
+    #bm, #bs { top: -4px; bottom: -4px; width: 3px; margin-left: -1.5px; border-radius: 2px; }
+    #bm { background: #ffffff; }
+    #bs { background: var(--warn); }
+    .ticks { position: relative; height: 20px; margin-top: 6px; font-size: 12px; color: var(--faint); }
+    .ticks span { position: absolute; top: 0; transform: translateX(-50%); white-space: nowrap; }
+    .ticks span:first-child { left: 0; transform: none; }
+    .ticks span:last-child { right: 0; transform: none; }
+    .legend { margin: 2px 0 0; font-size: 12.5px; color: var(--faint); }
+    .legend b { font-weight: 400; color: var(--warn); }
+    .kv { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; margin: 0 0 12px; font-size: 14px; }
+    .kv dt { color: var(--muted); }
+    .kv dd { margin: 0; color: var(--text); font-variant-numeric: tabular-nums; }
+    #sheetLine { padding: 10px 12px; font-size: 14px; color: var(--text); border: 1px solid var(--line2); border-radius: 10px; }
+    .warn { margin: 0 0 10px; padding: 0; list-style: none; }
+    .warn li { margin-bottom: 6px; padding: 8px 12px; font-size: 14px; color: var(--warn); border: 1px solid rgba(232, 184, 119, 0.3); border-radius: 10px; background: rgba(232, 184, 119, 0.06); }
+
+    .formula { margin: 0 0 10px; padding: 10px 12px; overflow-x: auto; white-space: nowrap; font-size: 15px; color: var(--text); border: 1px solid var(--line); border-radius: 10px; background: var(--field); }
+    .table-wrap { overflow-x: auto; margin: 6px -4px 10px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { text-align: left; vertical-align: top; padding: 7px 8px; border-bottom: 1px solid var(--line); color: var(--muted); }
+    th { color: var(--text); font-weight: 600; white-space: nowrap; }
+    td:first-child { color: var(--text); white-space: nowrap; }
+    footer { margin-top: 28px; color: var(--faint); font-size: 13px; text-align: center; }
+    footer p { margin: 10px 0 0; color: var(--faint); }
+    footer a[href^="https://beian"] { color: var(--faint); text-decoration: none; font-size: 12px; }
+    @media (max-width: 520px) {
+      .kv { grid-template-columns: 1fr; gap: 0; }
+      .kv dd { margin-bottom: 8px; }
+      .big { font-size: 42px; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="./icons/icon-192.png" alt="" width="48" height="48" />
+    <div><h1>暗场读数换算 EBI</h1><p>光子雨 · 用 SQM-L 估算等效背景照度</p></div>
+  </header>
+  <nav aria-label="本页目录">
+    <a href="#how">怎么测</a><a href="#formula">公式和系数</a><a href="#limits">来源和局限</a><a href="./app.html">打开模拟器</a>
+  </nav>
+
+  <section id="calc">
+    <h2>输入</h2>
+    <div class="grid">
+      <label class="field"><span class="lab">暗场读数<small>等/平方角秒</small></span>
+        <input id="m" type="number" inputmode="decimal" step="any" placeholder="如 20.25" autocomplete="off" /></label>
+      <label class="field"><span class="lab">读数时的管温<small>℃</small></span>
+        <input id="T" type="number" step="any" placeholder="如 24" autocomplete="off" /></label>
+    </div>
+    <div class="field">
+      <label class="lab" for="G">参数纸增益<small>Gain（亮度增益）</small></label>
+      <div class="pair">
+        <input id="G" type="number" inputmode="decimal" step="any" placeholder="如 12962" autocomplete="off" />
+        <select id="unit" aria-label="增益单位"><option value="cd">cd/m²/lx</option><option value="fl">fL/fc</option></select>
+      </div>
+    </div>
+    <fieldset>
+      <legend>荧光屏</legend>
+      <div class="seg">
+        <label><input type="radio" name="ph" value="P43" /><span>P43 绿</span></label>
+        <label><input type="radio" name="ph" value="P22" /><span>P22/P20 绿</span></label>
+        <label><input type="radio" name="ph" value="P45" /><span>P45 白</span></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>屏径和目镜里的视场</legend>
+      <div class="seg">
+        <label><input type="radio" name="fovp" value="32" /><span>14 mm 屏<br />约 32°</span></label>
+        <label><input type="radio" name="fovp" value="40" /><span>18 mm 屏<br />约 40°</span></label>
+        <label><input type="radio" name="fovp" value="custom" /><span>自己填</span></label>
+      </div>
+    </fieldset>
+    <div id="fovBox" hidden>
+      <label class="field"><span class="lab">视场全角<small>度</small></span>
+        <input id="fov" type="number" inputmode="decimal" step="any" placeholder="24–60" autocomplete="off" /></label>
+      <p class="hint">目镜里看到的整块屏的视场全角 = 2 × arctan（屏直径 ÷ 2 ÷ 目镜焦距）。</p>
+    </div>
+    <p class="hint" id="fovHint">两个预设按约 25 mm 焦距的目镜算；目镜不同请选“自己填”。</p>
+    <fieldset>
+      <legend>增益方式</legend>
+      <div class="seg">
+        <label><input type="radio" name="gain" value="auto" checked /><span>自动增益</span></label>
+        <label><input type="radio" name="gain" value="manual" /><span>手动增益<br />已拧到最大</span></label>
+      </div>
+    </fieldset>
+
+    <details class="adv">
+      <summary>更多选项（参考温度、参数纸对比等）</summary>
+      <fieldset>
+        <legend>读数方式</legend>
+        <div class="seg">
+          <label><input type="radio" name="sigm" value="0.10" checked /><span>手持<br />±0.10 等</span></label>
+          <label><input type="radio" name="sigm" value="0.05" /><span>固定夹具<br />±0.05 等</span></label>
+        </div>
+      </fieldset>
+      <div class="grid">
+        <label class="field"><span class="lab">管温误差<small>± ℃</small></span>
+          <input id="sigT" type="number" inputmode="decimal" step="any" value="1" autocomplete="off" /></label>
+        <label class="field"><span class="lab">参考温度<small>℃</small></span>
+          <input id="Tref" type="number" step="any" value="20" autocomplete="off" /></label>
+      </div>
+      <div class="field">
+        <label class="lab" for="sheet">参数纸 EBI<small>可不填，填了会和估算值对比</small></label>
+        <div class="pair">
+          <input id="sheet" type="number" inputmode="decimal" step="any" placeholder="如 0.15" autocomplete="off" />
+          <select id="sheetUnit" aria-label="参数纸 EBI 的单位"><option value="1">μlx</option><option value="0.1">10⁻¹¹ lm/cm²</option></select>
+        </div>
+      </div>
+      <p class="hint">美系参数纸的 EBI 常以 10⁻¹¹ lm/cm² 为单位，1 个这样的单位等于 0.1 μlx。对比时把参数纸值当作参考温度下的值。</p>
+      <label class="check"><input id="same" type="checkbox" /><span>这台 SQM-L 就是标定本页系数的那一台（一般不勾；不勾会多算 ±0.10 等的仪器个体差）</span></label>
+    </details>
+
+    <div class="btns">
+      <button class="btn" id="demo" type="button">填入示例</button>
+      <button class="btn" id="clear" type="button">清空</button>
+    </div>
+  </section>
+
+  <section id="result" aria-live="polite">
+    <h2>结果</h2>
+    <noscript><p class="empty">这个计算器需要开启 JavaScript。</p></noscript>
+    <p class="empty" id="empty">填好上面几项就出结果。</p>
+    <div id="res" hidden>
+      <p class="cap">折到 <span id="rTref">20</span> ℃ 的 EBI（估算）</p>
+      <p class="big"><span id="rRef"></span><small> μlx</small></p>
+      <p class="rng">1σ 范围 <strong id="rRef1"></strong> · 2σ 范围 <span id="rRef2"></span></p>
+      <div class="bar" aria-hidden="true">
+        <div class="track"><i class="g" style="left:33.333%"></i><i class="g" style="left:66.667%"></i><i id="b2"></i><i id="b1"></i><i id="bs" hidden></i><i id="bm"></i></div>
+        <div class="ticks"><span>0.01</span><span style="left:33.333%">0.1</span><span style="left:66.667%">1</span><span>10 μlx</span></div>
+        <p class="legend">白线是估算值，亮带是 1σ 范围，淡带是 2σ 范围<span id="legendSheet" hidden>，<b>橙线</b>是参数纸值</span>。</p>
+      </div>
+      <dl class="kv">
+        <dt>读数温度（<span id="rT"></span> ℃）下的 EBI</dt><dd id="rAtT"></dd>
+        <dt>折到 <span id="rTref2">20</span> ℃ 的暗场读数</dt><dd id="rDbl"></dd>
+        <dt>美系写法</dt><dd id="rPhot"></dd>
+        <dt>中间量</dt><dd id="rMid"></dd>
+      </dl>
+      <p id="sheetLine" hidden></p>
+      <ul class="warn" id="warn"></ul>
+      <div class="btns"><button class="btn primary" id="copy" type="button">复制结果</button></div>
+    </div>
+    <p class="hint" style="margin-top:8px">结果是估算，不等同于厂家按标准条件测出的 EBI。本页不联网，不保存任何输入。</p>
+  </section>
+
+  <section id="how">
+    <h2>怎么测</h2>
+    <ol>
+      <li><strong>仪器要用 SQM-L</strong>（带镜头的窄视场型号）。宽视场的普通 SQM 和手机 App 不适用。</li>
+      <li>物镜盖盖好，房间全黑，增像管开机稳定后再读。</li>
+      <li>SQM-L 的镜头贴近目镜、对准中心，连读几次取中间值。读数在 <strong>17–22.5 等</strong>之间才可靠。</li>
+      <li>自动增益的直接读；手动增益的把增益拧到最大再读（误差会更大）。</li>
+      <li>记下当时的管温。没有测温手段就填环境温度，前提是管子已在这个环境里放了足够久；握在手里或长时间开机会升温。</li>
+    </ol>
+    <p>暗场亮度随温度变化很快：温度每高约 5 ℃，暗场亮一倍，读数小 0.75 等。所以温度一定要记，不同温度的读数先折到同一温度再比。</p>
+  </section>
+
+  <section id="formula">
+    <h2>公式和系数</h2>
+    <p>SQM-L 读到的是屏的亮度，屏的暗场亮度 = EBI × 亮度增益，所以必须知道增益。</p>
+    <p class="formula">EBI<sub>T</sub> = A × F<sub>c</sub> × F<sub>v</sub> × 10<sup>−0.4 ×（m − 20）</sup> ×（10000 ÷ G）</p>
+    <p class="formula">EBI<sub>参考</sub> = EBI<sub>T</sub> × 2<sup>（T<sub>参考</sub> − T）÷ 4.93</sup></p>
+    <p>m 是暗场读数，T 是管温（℃），G 是亮度增益（cd/m²/lx；fL/fc 的数先除以 π），EBI 的单位是 μlx。</p>
+    <div class="table-wrap">
+      <table>
+        <tr><th>系数</th><th>取值</th><th>误差</th></tr>
+        <tr><td>基准系数 A</td><td>0.60（P43 绿屏，视场 32°）</td><td>±30%</td></tr>
+        <tr><td>屏色系数 F<sub>c</sub></td><td>P43 绿 1.00；P22 / P20 绿 0.90；P45 白 0.55</td><td>—；±10%；±30%</td></tr>
+        <tr><td>视场系数 F<sub>v</sub></td><td>24° 1.313；28° 1.117；32° 1.000；36° 0.929；40° 0.887；50° 0.820；60° 0.775（中间线性插值）</td><td>±5%</td></tr>
+        <tr><td>温度</td><td>每 4.93 ℃ 翻倍，读数每 ℃ 变 0.153 等</td><td>±0.02 等/℃</td></tr>
+        <tr><td>增益</td><td>按参数纸</td><td>自动 ±20%，手动 ±50%</td></tr>
+        <tr><td>SQM-L 个体差</td><td>—</td><td>±0.10 等</td></tr>
+      </table>
+    </div>
+    <p>各项误差相互独立，在对数空间里平方相加，得到一个范围因子 f：1σ 范围是 EBI ÷ f 到 EBI × f，2σ 范围是 EBI ÷ f² 到 EBI × f²。</p>
+    <p>反过来，参数纸 EBI 为 E₀ 时，预期读数 = 20 − 2.5 × log₁₀ [ E₀ × 2<sup>（T − T<sub>参考</sub>）÷ 4.93</sup> × G ÷（10000 × A × F<sub>c</sub> × F<sub>v</sub>）]。</p>
+  </section>
+
+  <section id="limits">
+    <h2>来源和局限</h2>
+    <ul>
+      <li><strong>系数只由一支管标定</strong>（P43 绿屏，14 mm 屏，自动增益）。同一支管上两条独立路线给出 0.70 和 0.53：一条是差分法（用已知的弱光照阴极，比较亮场和暗场），一条是暗场读数和自动亮度控制起作用后的读数之比。取 0.60，±30% 覆盖两条路线。</li>
+      <li><strong>白屏系数 0.55 是算出来的</strong>，由文献光谱得到，范围 0.43–0.73，没有直接标定。一支没有参与标定的白屏管做了对照：参数纸 0.08 μlx，本页算出 0.058（0.033–0.103）。</li>
+      <li><strong>P22 绿屏系数 0.90</strong> 同样由文献光谱算出，范围 0.80–0.97。</li>
+      <li><strong>视场系数</strong>按 SQM-L 角响应的实测结果（Cinzano 2007）算出。屏没有填满 SQM-L 的视场，视场越小读数越暗。</li>
+      <li><strong>温度斜率</strong>来自同一支管 11–29.5 ℃ 的九个点。另外两支管（一支绿屏二代、一支三代）的斜率是 0.147 和 0.150 等/℃，相差不大。超出这个温度范围是外推。</li>
+      <li><strong>增益的误差</strong>（自动 20%、手动 50%）是经验取值。参数纸上的增益是出厂时测的，装进整机后的实际增益可能不同。</li>
+      <li><strong>屏色系数只用于换算 EBI。</strong>比较“肉眼看到的背景有多亮”时直接比暗场读数，不要乘屏色系数。</li>
+    </ul>
+    <p>系数版本 2026-12-07。有了更多管子的标定数据后会更新。</p>
+  </section>
+
+  <footer><a class="back" href="./app.html">打开模拟器</a><p>光子雨 · 夜视天文模拟器 · <a href="./about.html">关于与隐私</a></p><p><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">琼ICP备2026014550号-1</a></p></footer>
+</main>
+<script>
+(function () {
+  'use strict';
+  // Model: dark-field SQM-L reading -> EBI. Coefficient set 2026-12-07.
+  var A = 0.60, SIG_A = Math.log(1.30);
+  var COLOR = { P43: [1.00, 0, 'P43 绿'], P22: [0.90, Math.log(1.10), 'P22/P20 绿'], P45: [0.55, Math.log(1.30), 'P45 白'] };
+  var D = 4.93;                                   // deg C per doubling of the dark emission
+  var S = 2.5 * Math.log(2) / Math.LN10 / D;      // mag per deg C
+  var SIG_S = 0.02, SIG_V = 0.05, SIG_U = 0.10;
+  var SIG_G = { auto: Math.log(1.20), manual: Math.log(1.50) };
+  var C = 0.4 * Math.LN10;                        // ln per mag
+  var FV = [1.313, 1.202, 1.117, 1.051, 1.000, 0.960, 0.929, 0.905, 0.887, 0.871, 0.857, 0.843, 0.831, 0.820, 0.809, 0.800, 0.791, 0.783, 0.775]; // 24..60 deg, step 2
+
+  function fv(fov) {
+    fov = Math.min(Math.max(fov, 24), 60);
+    var i = Math.min(Math.floor((fov - 24) / 2), FV.length - 2);
+    var t = (fov - (24 + 2 * i)) / 2;
+    return FV[i] + (FV[i + 1] - FV[i]) * t;
+  }
+  // o: { m, T, G, unit: 'cd'|'fl', phosphor, fov, Tref, sigM, sigT, sameSqm, gain: 'auto'|'manual' }
+  function calc(o) {
+    var G = o.unit === 'fl' ? o.G / Math.PI : o.G;
+    var fc = COLOR[o.phosphor][0], sc = COLOR[o.phosphor][1], f = fv(o.fov);
+    var eT = A * fc * f * Math.pow(10, -0.4 * (o.m - 20)) * (10000 / G);
+    var eRef = eT * Math.pow(2, (o.Tref - o.T) / D);
+    var v = SIG_A * SIG_A + sc * sc + SIG_V * SIG_V + Math.pow(C * o.sigM, 2) + Math.pow(SIG_G[o.gain], 2);
+    if (!o.sameSqm) v += Math.pow(C * SIG_U, 2);
+    var fT = Math.exp(Math.sqrt(v));
+    var fRef = Math.exp(Math.sqrt(v + Math.pow(C * S * o.sigT, 2) + Math.pow(C * SIG_S * (o.T - o.Tref), 2)));
+    return { G: G, fc: fc, fv: f, eT: eT, fT: fT, eRef: eRef, fRef: fRef, dblRef: o.m + S * (o.T - o.Tref) };
+  }
+  // Reading expected at temperature T for a sheet EBI of e0 (in microlux, at Tref).
+  function expected(e0, o) {
+    var G = o.unit === 'fl' ? o.G / Math.PI : o.G;
+    return 20 - 2.5 * Math.log(e0 * Math.pow(2, (o.T - o.Tref) / D) * G / (10000 * A * COLOR[o.phosphor][0] * fv(o.fov))) / Math.LN10;
+  }
+  window.ebiCalc = { calc: calc, expected: expected, fv: fv };
+
+  function $(id) { return document.getElementById(id); }
+  function num(id) { var s = $(id).value.trim(); return s === '' ? NaN : Number(s); }
+  function radio(name) { var e = document.querySelector('input[name="' + name + '"]:checked'); return e ? e.value : null; }
+  function setRadio(name, value) {
+    var list = document.querySelectorAll('input[name="' + name + '"]');
+    for (var i = 0; i < list.length; i++) list[i].checked = list[i].value === value;
+  }
+  function fmt(x) {
+    if (!isFinite(x)) return '—';
+    var a = Math.abs(x);
+    if (a >= 10) return String(Math.round(x));
+    if (a >= 0.995) return x.toFixed(1);
+    if (a >= 0.001) return x.toPrecision(2);
+    return x.toExponential(1);
+  }
+  function plain(x) { return String(+x.toFixed(2)); }
+  function range(e, f) { return fmt(e / f) + '–' + fmt(e * f); }
+  function pos(x) { var p = (Math.log(x) / Math.LN10 + 2) / 3; return Math.min(1, Math.max(0, p)) * 100; }
+  function band(el, lo, hi) { var a = pos(lo), b = pos(hi); el.style.left = a + '%'; el.style.width = Math.max(b - a, 0.8) + '%'; }
+
+  var last = null;
+
+  function read() {
+    var fp = radio('fovp');
+    var o = { m: num('m'), T: num('T'), G: num('G'), unit: $('unit').value, phosphor: radio('ph'), gain: radio('gain') || 'auto',
+      fov: fp === 'custom' ? num('fov') : fp ? Number(fp) : NaN, Tref: num('Tref'), sigM: Number(radio('sigm') || 0.10), sigT: num('sigT'), sameSqm: $('same').checked };
+    if (!isFinite(o.Tref)) o.Tref = 20;
+    if (!(o.sigT >= 0)) o.sigT = 1;
+    return o;
+  }
+
+  function update() {
+    var custom = radio('fovp') === 'custom';
+    $('fovBox').hidden = !custom;
+    $('fovHint').hidden = custom;
+    var o = read(), missing = [];
+    if (!isFinite(o.m)) missing.push('暗场读数');
+    if (!isFinite(o.T)) missing.push('管温');
+    if (!(o.G > 0)) missing.push('增益');
+    if (!o.phosphor) missing.push('荧光屏');
+    if (!(o.fov > 0)) missing.push('视场');
+    if (missing.length) {
+      last = null;
+      $('res').hidden = true;
+      $('empty').hidden = false;
+      $('empty').textContent = missing.length === 5 ? '填好上面几项就出结果。' : '还差：' + missing.join('、') + '。';
+      return;
+    }
+    var r = calc(o);
+    $('empty').hidden = true;
+    $('res').hidden = false;
+    $('rTref').textContent = plain(o.Tref);
+    $('rTref2').textContent = plain(o.Tref);
+    $('rRef').textContent = fmt(r.eRef);
+    $('rRef1').textContent = range(r.eRef, r.fRef);
+    $('rRef2').textContent = range(r.eRef, r.fRef * r.fRef);
+    $('rT').textContent = plain(o.T);
+    $('rAtT').textContent = fmt(r.eT) + ' μlx（1σ ' + range(r.eT, r.fT) + '）';
+    $('rDbl').textContent = r.dblRef.toFixed(2) + ' 等';
+    $('rPhot').textContent = fmt(r.eRef * 10) + ' × 10⁻¹¹ lm/cm²';
+    $('rMid').textContent = '增益 ' + Math.round(r.G) + ' cd/m²/lx · 屏色系数 ' + r.fc.toFixed(2) + ' · 视场系数 ' + r.fv.toFixed(3) + ' · 范围因子 ' + r.fRef.toFixed(2);
+    band($('b2'), r.eRef / (r.fRef * r.fRef), r.eRef * r.fRef * r.fRef);
+    band($('b1'), r.eRef / r.fRef, r.eRef * r.fRef);
+    $('bm').style.left = pos(r.eRef) + '%';
+
+    var e0 = num('sheet') * Number($('sheetUnit').value), sheetText = '';
+    var hasSheet = e0 > 0;
+    $('bs').hidden = !hasSheet;
+    $('legendSheet').hidden = !hasSheet;
+    $('sheetLine').hidden = !hasSheet;
+    if (hasSheet) {
+      $('bs').style.left = pos(e0) + '%';
+      var mExp = expected(e0, o), lo1 = r.eRef / r.fRef, hi1 = r.eRef * r.fRef, lo2 = lo1 / r.fRef, hi2 = hi1 * r.fRef;
+      var verdict = e0 >= lo1 && e0 <= hi1 ? '参数纸值落在 1σ 范围内，和这次读数相符。'
+        : e0 >= lo2 && e0 <= hi2 ? '参数纸值在 1σ 范围外、2σ 范围内，不算矛盾。'
+        : '参数纸值在 2σ 范围之外，和这次读数对不上。';
+      sheetText = '参数纸 EBI ' + fmt(e0) + ' μlx：按它算，' + plain(o.T) + ' ℃ 时暗场应读到 ' + mExp.toFixed(2) + ' 等（实际 ' + o.m.toFixed(2) + '）。估算值是参数纸值的 ' + fmt(r.eRef / e0) + ' 倍。' + verdict;
+      $('sheetLine').textContent = sheetText;
+    }
+
+    var w = [];
+    if (o.m > 22.5) w.push('读数暗于 22.5 等，接近 SQM-L 的极限，结果不太可靠。');
+    if (o.m < 17) w.push('读数亮于 17 等：可能漏光、没盖物镜盖，或者不是暗场状态。');
+    if (Math.abs(o.T - o.Tref) > 8) w.push('读数温度离参考温度超过 8 ℃，温度折算的误差大（已计入范围）。');
+    if (o.T < 10 || o.T > 30) w.push('管温超出温度斜率的实测范围（约 10–30 ℃），折算是外推。');
+    if (o.fov < 24 || o.fov > 60) w.push('视场超出查表范围（24–60°），按端点取值。');
+    if (o.gain === 'manual') w.push('手动增益：实际增益可能和参数纸不同，误差已放大。');
+    var ul = $('warn');
+    ul.textContent = '';
+    for (var i = 0; i < w.length; i++) { var li = document.createElement('li'); li.textContent = w[i]; ul.appendChild(li); }
+
+    last = [
+      '暗场 ' + o.m.toFixed(2) + ' 等，管温 ' + plain(o.T) + ' ℃，增益 ' + plain(o.G) + ' ' + (o.unit === 'fl' ? 'fL/fc' : 'cd/m²/lx') + '，' + COLOR[o.phosphor][2] + '，视场 ' + plain(o.fov) + '°，' + (o.gain === 'manual' ? '手动增益' : '自动增益'),
+      'EBI（' + plain(o.Tref) + ' ℃）≈ ' + fmt(r.eRef) + ' μlx，1σ 范围 ' + range(r.eRef, r.fRef) + '，2σ 范围 ' + range(r.eRef, r.fRef * r.fRef),
+      '读数温度下 ≈ ' + fmt(r.eT) + ' μlx（1σ ' + range(r.eT, r.fT) + '）；折到 ' + plain(o.Tref) + ' ℃ 的暗场读数 ' + r.dblRef.toFixed(2) + ' 等'
+    ];
+    if (sheetText) last.push(sheetText);
+    for (var k = 0; k < w.length; k++) last.push('注意：' + w[k]);
+    last.push('估算工具：https://phosphorsky.com/ebi.html');
+  }
+
+  function copyText(text, done) {
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.left = '-9999px';
+      document.body.appendChild(ta); ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      done(ok);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { done(true); }, fallback);
+    else fallback();
+  }
+
+  var inputs = document.querySelectorAll('#calc input, #calc select');
+  for (var i = 0; i < inputs.length; i++) { inputs[i].addEventListener('input', update); inputs[i].addEventListener('change', update); }
+  $('demo').addEventListener('click', function () {
+    $('m').value = '20.25'; $('T').value = '24.3'; $('G').value = '12962'; $('unit').value = 'cd';
+    setRadio('ph', 'P43'); setRadio('fovp', '32'); setRadio('gain', 'auto');
+    update();
+  });
+  $('clear').addEventListener('click', function () {
+    $('m').value = ''; $('T').value = ''; $('G').value = ''; $('fov').value = ''; $('sheet').value = '';
+    setRadio('ph', null); setRadio('fovp', null);
+    update();
+  });
+  $('copy').addEventListener('click', function () {
+    if (!last) return;
+    var btn = $('copy');
+    copyText(last.join('\n'), function (ok) {
+      btn.textContent = ok ? '已复制' : '复制失败，请手动选择文字';
+      setTimeout(function () { btn.textContent = '复制结果'; }, 1600);
+    });
+  });
+  update();
+})();
+</script>
+</body>
+</html>
