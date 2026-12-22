@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="夜拍电脑出片：把手机上夜拍录的 RAW 拉到电脑，用电脑的显卡出成片。">
+<link rel="icon" href="../../favicon.ico">
+<title>夜拍电脑出片</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #04070a; color: #d7e6e3;
+         font: 16px/1.7 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+         -webkit-text-size-adjust: 100%; }
+  main { max-width: 560px; margin: 0 auto; padding: 32px 20px 40px; }
+  h1 { margin: 0; font-size: 28px; font-weight: 600; letter-spacing: 0.02em; }
+  .tagline { margin: 6px 0 24px; color: #7d9592; font-size: 15px; }
+  .card { background: #0b1413; border: 1px solid #1f302e; border-radius: 14px; padding: 20px; }
+  .btn { display: block; padding: 16px 12px; border: 1px solid #3a5350; border-radius: 12px;
+         background: #12201f; color: #e6f2ef; font-size: 19px; font-weight: 600;
+         text-align: center; text-decoration: none; }
+  .btn:active { background: #1a2c2a; }
+  .meta { margin: 12px 0 0; color: #9fb8b4; font-size: 15px; text-align: center; }
+  .req { margin: 18px 0 0; padding: 12px 14px; border-left: 3px solid #d9a441;
+         background: #17130a; color: #f0d9a0; font-size: 15px; border-radius: 6px; }
+  h2 { margin: 32px 0 10px; color: #9fb8b4; font-size: 17px; font-weight: 600; }
+  ul, ol { margin: 0; padding-left: 1.3em; color: #b5c9c5; font-size: 15px; }
+  li { margin: 6px 0; }
+  a { color: #d9a441; }
+  .notes { color: #b5c9c5; font-size: 15px; word-break: break-word; }
+  .sha { margin: 28px 0 0; color: #7d9592; word-break: break-all;
+         font: 12px/1.6 Consolas, 'Cascadia Mono', 'Courier New', monospace; }
+  footer { margin-top: 36px; color: #6f8784; font-size: 13px; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <h1>夜拍电脑出片</h1>
+  <p class="tagline">把手机上夜拍录的 RAW 拉到电脑，用电脑的显卡出成片。</p>
+
+  <div class="card">
+    <a class="btn" href="./NightCamPC-0.9.0-26122202-d1b6f439-setup.exe" download>下载 Windows 安装包</a>
+    <p class="meta">版本 0.9.0（26122202）· 大小 69 MB</p>
+    <p class="meta">发布日期 2026-12-22</p>
+    <p class="req">需要 64 位的 Windows 10（1809 及以上）或 Windows 11，内存 8 GB 以上。请在电脑上下载，手机装不了。</p>
+  </div>
+
+  <h2>第一次安装</h2>
+  <ul>
+    <li>安装包没有花钱买微软认可的签名，Windows 会弹出蓝色的“Windows 已保护你的电脑”。点“更多信息”，再点“仍要运行”。浏览器也可能提示“不常下载”，选“保留”。</li>
+    <li>不放心可以先核对页面最下面的 SHA-256：在下载文件夹打开 PowerShell，运行 <code>Get-FileHash 文件名</code>。</li>
+    <li>不用管理员权限，也不用另外装别的程序。装好以后桌面上有“夜拍电脑出片”。</li>
+  </ul>
+
+  <h2>连手机</h2>
+  <ol>
+    <li>手机上用夜拍录几段 RAW，等它保存好。</li>
+    <li>用数据线接上电脑，手机解锁，USB 用途选“传输文件”。</li>
+    <li>电脑上打开“夜拍电脑出片”，左边会出现这台手机，点“拉取新素材”。</li>
+  </ol>
+  <ul>
+    <li>有的手机不让电脑看到夜拍的素材，左边会说明，可以改用 USB 调试，步骤也写在那里。</li>
+    <li>录的时候最好别插着线。插着线录的那几段，要拔下重插一次才能拉。</li>
+    <li>手机上的原片不会被改动或删除。</li>
+  </ul>
+
+  <h2>显卡</h2>
+  <ul>
+    <li>NVIDIA GTX 10 系到 RTX 50 系、AMD RX 5000 系及以后、Intel 7 代酷睿及以后的核显，按资料都能用显卡编码。实际只在很少几种显卡上试过。</li>
+    <li>第一次打开会花一两分钟试显卡：先出几帧和标准画面核对，对得上才用。显卡编码用不了时会自动改用 CPU，只是慢一些。</li>
+  </ul>
+
+  <h2>隐私</h2>
+  <ul>
+    <li>素材和成片只在你的电脑上，不上传。</li>
+    <li>打开时会来本站看一眼有没有新版（一直开着就每天看一次），可以在设置里关掉。除了这个，它不自己联网。</li>
+    <li>日志只记在你的电脑上。只有你看过全文、点了“加密发送”，诊断报告才会发出来。</li>
+  </ul>
+
+  <h2>本版更新</h2>
+  <div class="notes">第一版。<br><br>- 把手机上夜拍录的 RAW 拉到电脑，用和手机相同的算法出成片。<br>- 手机只要选“传输文件”就能拉，不用开 USB 调试。拉完会核对，没核对过的会写明。<br>- 可以调挡位、分辨率、彩色或单色、去闪点和画面，调整时能看到预览。一次能排很多段。<br>- NVIDIA、AMD、Intel 显卡都支持显卡编码，其中 AMD 还没实测过。用不了时自动改用 CPU，会慢一些。<br>- 有新版会提示，点了才更新。<br><br>已知情况：<br>- 只在很少几种显卡和手机上试过，别的型号可能有问题，欢迎发诊断报告。<br>- 没有显卡能用时全靠 CPU，会非常慢。<br>- 几 GB 的大片，拉到一半点停止，要等这个文件读完才停。</div>
+
+  <p class="sha">SHA-256: 8ed4bd17f4398ed191312c0df95996cb261da3fac89d73d5ab6bc781c512b759</p>
+  <footer>遇到问题，请在“设置与状态”里点“生成诊断报告”。手机版在<a href="../">这里</a>。</footer>
+</main>
+</body>
+</html>
